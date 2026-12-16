@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaduna State University Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="registration-card" aria-labelledby="page-title">
+      <div class="card-heading">
+        <div class="brand-mark" aria-hidden="true">KASU</div>
+        <p class="eyebrow">KADUNA STATE UNIVERSITY</p>
+        <h1 id="page-title">Kaduna State University Registration</h1>
+        <p class="intro">Begin your journey with Kaduna State University. Fill in your details to get started.</p>
+      </div>
+
+      <form id="registration-form" novalidate>
+        <div class="form-grid">
+          <div class="form-field full-width">
+            <label for="full-name">Full name</label>
+            <input id="full-name" name="fullName" type="text" placeholder="e.g. Alex Morgan" required>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="form-field">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" placeholder="+1 (555) 000-0000" required>
+          </div>
+
+          <div class="form-field">
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender" required>
+              <option value="">Select your gender</option>
+              <option value="female">Female</option>
+              <option value="male">Male</option>
+              <option value="non-binary">Non-binary</option>
+              <option value="prefer-not-to-say">Prefer not to say</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="date-of-birth">Date of birth</label>
+            <input id="date-of-birth" name="dateOfBirth" type="date" required>
+          </div>
+        </div>
+
+        <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+
+        <button type="submit">Create my registration <span aria-hidden="true">→</span></button>
+        <p class="privacy-note">Your information will only be used for your student registration.</p>
+      </form>
+    </section>
+    <p class="page-footer">A brighter future starts with one small step.<br>Built by Samson Aderibigbe</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
